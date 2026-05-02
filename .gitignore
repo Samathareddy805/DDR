@@ -1,0 +1,6 @@
+.env
+__pycache__/
+outputs/*.html
+outputs/*.pdf
+outputs/extracted_images/
+*.pyc

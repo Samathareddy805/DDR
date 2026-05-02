@@ -1,0 +1,6 @@
+pymupdf
+groq
+jinja2
+weasyprint
+pillow
+python-dotenv
